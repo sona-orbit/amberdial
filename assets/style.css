@@ -194,6 +194,8 @@ html:not(.js) .radio .deck, html:not(.js) .bands { display: none; }
 .crop { margin: 0; min-width: 0; }
 .crop img { display: block; width: 100%; border-radius: 12px; box-shadow: 0 10px 24px rgba(60, 40, 20, .18); }
 .crop-globe img { border-radius: 50%; background: #120d09; }
+.crop-presets { max-width: 32.5rem; margin: 20px auto 0; }
+.crop-presets figcaption { margin-top: 10px; font-size: .875rem; color: var(--mist); text-align: center; text-wrap: balance; }
 .spec-box { margin-top: 26px; border-top: 1px solid var(--line); }
 .spec-box summary { cursor: pointer; padding: 12px 0; font-weight: 600; }
 .spec { width: 100%; border-collapse: collapse; font-size: 0.9375rem; }
