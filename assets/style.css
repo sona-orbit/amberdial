@@ -1,14 +1,20 @@
 /* 琥珀台 Amberdial website. Colours are the radio's cream body, brushed metal and amber dial glass; the site is
-   always light. Headings use Noto Serif TC (the app's display face), quotes LXGW WenKai TC
-   (the app's reading face); both are OFL, loaded from Google Fonts. Font sizes in rem only. */
+   always light. Headings use Noto Serif in the script of the page language (Noto Serif TC is the app's display
+   face; OFL, loaded from Google Fonts). Font sizes in rem only. */
 :root {
   --bg: #F3ECDF; --deep: #EAE0CD; --lapis: #FBF7EF; --line: #D9CCB2; --ink: #2A2018; --mist: #6F6253;
   --gold: #A8461F; --amber: #E9962F; --glass: #15100B; --press: #B5321F;
   --serif: "Noto Serif TC", "Songti TC", "PMingLiU", serif;
-  --kai: "LXGW WenKai TC", "Kaiti TC", "BiauKai", serif;
   --sans: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  --vfd: "SF Mono", ui-monospace, Menlo, Consolas, monospace;
   color-scheme: light;
 }
+:root:lang(zh-Hans) { --serif: "Noto Serif SC", "Songti SC", serif; --sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif; }
+:root:lang(ja) { --serif: "Noto Serif JP", "Hiragino Mincho ProN", serif; --sans: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", "Yu Gothic", sans-serif; }
+:root:lang(ko) { --serif: "Noto Serif KR", "AppleMyungjo", serif; --sans: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif; }
+:root:lang(en), :root:lang(es), :root:lang(de), :root:lang(fr), :root:lang(pt), :root:lang(vi) {
+  --serif: "Noto Serif", Georgia, serif; --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+:lang(en) h1, :lang(es) h1, :lang(de) h1, :lang(fr) h1, :lang(pt) h1, :lang(vi) h1 { letter-spacing: -0.02em; }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 1.0625rem/1.75 var(--sans); -webkit-font-smoothing: antialiased; }
 img { max-width: 100%; height: auto; }
@@ -38,8 +44,10 @@ p, li, dd { text-wrap: pretty; }
 .foot-links a { color: var(--mist); text-decoration: none; }
 .foot-links a:hover { color: var(--ink); }
 .foot-copy { margin: 0; }
-.foot-langs { grid-column: 1 / -1; display: flex; gap: 14px; border-top: 1px solid rgba(168, 150, 120, .35); padding-top: 14px; }
+.foot-langs { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 6px 16px; border-top: 1px solid rgba(168, 150, 120, .35); padding-top: 14px; }
 .foot-langs b { color: var(--ink); font-weight: 600; }
+.foot-langs a { color: var(--mist); text-decoration: none; }
+.foot-langs a:hover { color: var(--ink); text-decoration: underline; }
 
 /* phone frame: one real screen */
 .phone { background: #15100B; border: 1px solid #3a2f24; border-radius: 40px; padding: 9px; box-shadow: 0 30px 80px rgba(60, 40, 20, .28); max-width: 300px; }
@@ -71,22 +79,64 @@ figcaption, .cap { color: var(--mist); font-size: 0.875rem; line-height: 1.6; ma
 .sec-head p { margin: 0; color: var(--mist); }
 .kicker { color: var(--gold); font-size: 0.8125rem; letter-spacing: .14em; margin: 0 0 10px; font-weight: 600; }
 
-/* 四個分頁: scroll story; the phone on the right stays and changes with the step being read (site.js) */
-.story { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 72px; }
-.step { padding: 8px 0 72px; }
-.step h3 { font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem); line-height: 1.25; margin: 0 0 12px; }
-.step p { color: var(--mist); margin: 0; max-width: 32em; }
-.step .kicker { color: var(--gold); }
-.step-shot { margin-top: 28px; }
-.story-stage { display: none; }
-.js .story-stage { display: block; position: sticky; top: 96px; align-self: start; }
-.js .step-shot { display: none; }
-.js .step { min-height: 58vh; opacity: .38; transition: opacity .35s; }
-.js .step:last-child { min-height: 36vh; }
-.js .step.on { opacity: 1; }
-.stage-phone img { transition: opacity .25s; }
-.stage-phone.swap img { opacity: 0; }
+/* 怎麼用: text and a crop of the real UI, alternating */
+.feat { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px 72px; align-items: center; padding: 8px 0 72px; }
+.feat:last-child { padding-bottom: 0; }
+.feat.flip .feat-text { order: 2; }
+.feat h3 { font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem); line-height: 1.25; margin: 0 0 12px; }
+.feat-text p:not(.kicker) { color: var(--mist); margin: 0; max-width: 32em; }
+.crop { margin: 0; justify-self: stretch; text-align: center; min-width: 0; }
+.crop img { display: block; width: 100%; margin: 0 auto; border-radius: 22px; box-shadow: 0 24px 60px rgba(60, 40, 20, .22); }
+.crop-dial img { max-width: min(100%, 460px); }
+.crop-globe img { max-width: min(100%, 380px); border-radius: 50%; background: #120d09; }
+.crop-sleep img { max-width: min(100%, 520px); border-radius: 12px; }
+.crop-keys img { max-width: min(100%, 460px); border-radius: 18px; }
+.crop figcaption { max-width: 30em; margin-left: auto; margin-right: auto; }
+.keys-grid, .picks-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px 72px; align-items: center; }
+.picks-grid { align-items: start; }
+.keys h2, .picks h2 { font-size: clamp(1.5rem, 1.1rem + 1.6vw, 2.25rem); line-height: 1.25; margin: 6px 0 14px; }
+.picks p { color: var(--mist); max-width: 36em; }
 
+/* 試聽: a small piece of the radio. Cream body, amber dot-matrix glass, cream and red keys. */
+.listen { min-width: 0; }
+.listen h3 { font-size: 1.375rem; margin: 0 0 6px; }
+.listen .listen-lead { margin: 0 0 18px; }
+.player { background: linear-gradient(#F7F0E2, #E8DCC4); border: 1px solid #CDBB98; border-radius: 26px; padding: 16px 16px 18px;
+  box-shadow: 0 1px 0 #fff inset, 0 24px 60px rgba(60, 40, 20, .2); max-width: 520px; }
+.pl-glass { background: radial-gradient(120% 90% at 50% 0%, #2a1a0c, #0d0906 70%); border-radius: 14px; padding: 14px 18px 16px;
+  border: 6px solid #cfd0d0; outline: 1px solid #8f8f8f; color: #FFB347; font-family: var(--vfd);
+  box-shadow: 0 0 0 1px #000 inset, 0 -14px 30px rgba(255, 140, 30, .12) inset; min-height: 11.5rem; }
+.pl-glass p { margin: 0; color: #FFB347; }
+.pl-top { display: flex; gap: 14px; font-size: 0.8125rem; letter-spacing: .06em; opacity: .9; text-shadow: 0 0 6px rgba(255, 160, 50, .55); }
+.pl-band { margin-left: auto; }
+.pl-st { white-space: nowrap; }
+.pl-freq { margin: 6px 0 2px !important; line-height: 1; display: flex; align-items: baseline; gap: 8px; }
+.pl-freq b { font-size: 3rem; font-weight: 800; letter-spacing: .02em; color: #FFB347;
+  text-shadow: 0 0 10px rgba(255, 150, 40, .6), 0 0 2px rgba(255, 190, 90, .9); }
+.pl-freq small { font-size: 0.8125rem; opacity: .85; }
+/* dot-matrix look: the glowing text seen through a fine grid of dots */
+.pl-freq b, .pl-nm { -webkit-mask-image: radial-gradient(circle at center, #000 58%, rgba(0, 0, 0, .25) 64%);
+  mask-image: radial-gradient(circle at center, #000 58%, rgba(0, 0, 0, .25) 64%); -webkit-mask-size: 3px 3px; mask-size: 3px 3px; }
+.pl-name { font-size: 1.375rem; font-weight: 700; line-height: 1.3; margin-top: 8px !important; text-shadow: 0 0 8px rgba(255, 150, 40, .5);
+  display: flex; gap: 10px; align-items: baseline; overflow-wrap: anywhere; }
+.pl-flag { font-size: 1.125rem; text-shadow: none; }
+.pl-why { font-family: var(--sans); font-size: 0.875rem; line-height: 1.55; margin-top: 8px !important; color: #E9A24A !important; opacity: .9; min-height: 2.7em; }
+.pl-ctrl { display: grid; grid-template-columns: 1fr 1.4fr 1fr; gap: 8px; margin-top: 14px; padding: 6px; background: #141010; border-radius: 12px; }
+.key { appearance: none; border: 0; border-radius: 7px; min-height: 56px; cursor: pointer; font: 600 0.9375rem/1 var(--sans);
+  color: #5d5246; background: linear-gradient(#FBF6EA, #E6DAC2); box-shadow: 0 -3px 0 #CDBFA4 inset, 0 2px 0 rgba(255, 255, 255, .5) inset;
+  display: flex; align-items: center; justify-content: center; gap: 8px; transition: transform .08s, box-shadow .08s; }
+.key svg { fill: currentColor; }
+.key:active { transform: translateY(2px); box-shadow: 0 -1px 0 #CDBFA4 inset; }
+.key-red { color: #FCEDE4; background: linear-gradient(#C8442C, #9E2C1A); box-shadow: 0 -3px 0 #7A1E10 inset, 0 2px 0 rgba(255, 255, 255, .25) inset; }
+.key-red .i-stop, .key-red[aria-pressed="true"] .i-play { display: none; }
+.key-red[aria-pressed="true"] .i-stop { display: inline; }
+.key-red[aria-pressed="true"] { transform: translateY(2px); filter: brightness(.92); box-shadow: 0 -1px 0 #7A1E10 inset; }
+.key:focus-visible { outline: 3px solid var(--amber); outline-offset: 2px; }
+.pl-pick { display: flex; align-items: center; gap: 10px; margin-top: 12px; font-size: 0.875rem; color: var(--mist); }
+.pl-pick select { flex: 1; min-width: 0; width: 100%; font: inherit; font-size: 1rem; color: var(--ink); background: #FBF7EF; border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; }
+.pl-msg { margin: 10px 2px 0; font-size: 0.875rem; color: var(--press); }
+html:not(.js) .pl-ctrl, html:not(.js) .pl-pick { display: none; }
+.listen .disclaimer { margin-top: 14px; font-size: 0.8125rem; max-width: 520px; }
 
 /* text + one phone, alternating */
 .row-grid { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 72px; align-items: center; }
@@ -95,8 +145,9 @@ figcaption, .cap { color: var(--mist); font-size: 0.875rem; line-height: 1.6; ma
 .row-text h2 { font-size: clamp(1.75rem, 1.3rem + 1.8vw, 2.625rem); line-height: 1.2; margin: 0 0 18px; }
 .row-text p { color: var(--mist); max-width: 34em; }
 .learn { margin: 8px 0 0; display: grid; gap: 0; }
-.learn div { display: grid; grid-template-columns: 7.5em 1fr; gap: 12px; padding: 12px 0; border-top: 1px solid rgba(168, 150, 120, .4); }
+.learn div { display: grid; grid-template-columns: 10em 1fr; gap: 12px; padding: 12px 0; border-top: 1px solid rgba(168, 150, 120, .4); }
 .learn dt { font-weight: 700; }
+:lang(zh) .learn div { grid-template-columns: 7.5em 1fr; }
 .learn dd { margin: 0; color: var(--mist); }
 
 /* 三種外觀 */
@@ -158,7 +209,7 @@ figcaption, .cap { color: var(--mist); font-size: 0.875rem; line-height: 1.6; ma
 .links-line { display: flex; flex-wrap: wrap; gap: 8px 22px; }
 .nf { text-align: center; padding: 96px 0; }
 .nf img { border-radius: 22px; }
-.nf .foot-langs { justify-content: center; border: 0; }
+.nf-links { list-style: none; padding: 0; margin: 18px 0 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 18px; font-size: 0.9375rem; }
 
 /* Sona Orbit app carousel (support / privacy / terms) */
 .promo { margin: 48px 0 0; background: var(--deep); border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; }
@@ -175,13 +226,12 @@ figcaption, .cap { color: var(--mist); font-size: 0.875rem; line-height: 1.6; ma
 @media (max-width: 56em) {
   .sec { padding: 72px 0; }
   .sec-head { grid-template-columns: 1fr; margin-bottom: 36px; }
-  .story, .row-grid, .flip .row-grid, .try-grid, .facts-grid { grid-template-columns: minmax(0, 1fr); gap: 36px; }
+  .row-grid, .flip .row-grid, .try-grid, .facts-grid, .feat, .keys-grid, .picks-grid { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .feat.flip .feat-text { order: 0; }
+  .player { max-width: none; }
   .flip .row-text { order: 0; }
-  .js .story-stage { display: none; }
-  .js .step-shot { display: block; }
-  .js .step { min-height: 0; opacity: 1; }
-  .step-shot .phone, .row-grid figure .phone { margin: 0 auto; }
-  .row-grid figure, .step-shot { text-align: center; }
+  .row-grid figure .phone { margin: 0 auto; }
+  .row-grid figure { text-align: center; }
   .tour-item, .tour-item.flip { grid-template-columns: minmax(0, 1fr); gap: 24px; }
   .tour-item.flip .tour-text { order: 0; }
   .tour-item .phone { margin: 0 auto; width: 100%; max-width: 280px; }
@@ -216,11 +266,11 @@ figcaption, .cap { color: var(--mist); font-size: 0.875rem; line-height: 1.6; ma
 @media (prefers-color-scheme: dark) { :root { color-scheme: dark; } }
 @media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }
 @media (prefers-reduced-motion: reduce) {
-  .js .step, .stage-phone img { transition: none; }
+  .key { transition: none; }
 }
 
 /* 琥珀台：沒有截圖的文字段 */
-.textrow h2 { font-size: clamp(1.5rem, 1.1rem + 1.6vw, 2.25rem); margin: 6px 0 14px; }
+.textrow h2 { font-size: clamp(1.5rem, 1.1rem + 1.6vw, 2.25rem); line-height: 1.25; margin: 6px 0 14px; }
 .textrow p { color: var(--mist); max-width: 36em; }
 .two { display: grid; grid-template-columns: 1fr 1fr; gap: 40px 64px; }
 @media (max-width: 760px) { .two { grid-template-columns: 1fr; } }
