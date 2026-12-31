@@ -268,3 +268,15 @@ html:not(.js) .radio .deck, html:not(.js) .bands { display: none; }
   .key, .needle { transition: none; }
   .radio.is-on .grille { animation: none; }
 }
+
+/* one-tap import into the app (2026-12-31) */
+.import-box { margin-top: 26px; padding: 20px 22px; background: var(--lapis); border: 1px solid var(--line); border-radius: 16px; }
+.import-box h3 { margin: 0 0 6px; font-size: 1.25rem; }
+.import-box p { margin: 8px 0; }
+.imp-all { display: inline-block; margin-top: 4px; padding: 12px 20px; border-radius: 12px; background: var(--press); color: #fff; font-weight: 700; text-decoration: none; }
+.imp-all:hover { filter: brightness(1.08); }
+.imp-bands { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 0.9375rem; }
+.imp-bands span { color: var(--mist); margin-right: 2px; }
+.imp-band { padding: 5px 11px; border: 1px solid var(--line); border-radius: 999px; background: var(--bg); color: var(--ink); text-decoration: none; }
+.imp-band:hover { border-color: var(--gold); }
+.imp-band small { color: var(--mist); margin-left: 3px; }

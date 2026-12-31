@@ -1,0 +1,59 @@
+#EXTM3U
+#EXTINF:-1 tvg-country="FR" group-title="soul",Jazz Radio Soul
+http://jazz-wr10.ice.infomaniak.ch/jazz-wr10-128.mp3
+#EXTINF:-1 tvg-country="FR",100% Radio Hit
+http://100radio-hit.ice.infomaniak.ch/100radio-hit-128.mp3
+#EXTINF:-1 tvg-country="FR" group-title="classic;classical",France Musique | Classique Easy
+http://direct.francemusique.fr/live/francemusiqueeasyclassique-hifi.mp3
+#EXTINF:-1 tvg-country="FR" group-title="latin;reggaeton",Latina Reggaeton
+http://latinareggaeton.ice.infomaniak.ch/latinareggaeton.mp3
+#EXTINF:-1 tvg-country="FR" group-title="metal;music",La Grosse Radio Métal
+http://hd.lagrosseradio.info/lagrosseradio-metal-192.mp3
+#EXTINF:-1 tvg-country="FR" group-title="aac;public radio;radio france",FIP Reggae
+http://icecast.radiofrance.fr/fipreggae-hifi.aac
+#EXTINF:-1 tvg-country="FR" group-title="latin",Latina
+http://start-latina.ice.infomaniak.ch/start-latina-high.mp3
+#EXTINF:-1 tvg-country="FR" group-title="aac;information;public radio",France Info
+http://icecast.radiofrance.fr/franceinfo-hifi.aac
+#EXTINF:-1 tvg-country="FR" group-title="jazz;women",Jazz Radio Only Women
+http://jazz-wr16.ice.infomaniak.ch/jazz-wr16-128.mp3
+#EXTINF:-1 tvg-country="FR",Chante France
+http://stream.chantefrance.com/Chante_France
+#EXTINF:-1 tvg-country="FR",Generations R&B
+http://generationfm-slowjam.ice.infomaniak.ch/generationfm-slowjam-high.mp3
+#EXTINF:-1 tvg-country="FR" group-title="meditation;spiritual;yoga",Yoga Chill
+http://178.32.111.41:8027/stream-128kmp3-YogaChill
+#EXTINF:-1 tvg-country="FR" group-title="80s",Chante France 80's
+http://stream1.chantefrance.com/cf-80
+#EXTINF:-1 tvg-country="FR" group-title="music;reggae",La Grosse Radio Reggae
+http://hd.lagrosseradio.info/lagrosseradio-reggae-192.mp3
+#EXTINF:-1 tvg-country="FR" group-title="electro;jazz;swing",Jazz Radio Electro Swing
+http://jazz-wr04.ice.infomaniak.ch/jazz-wr04-128.mp3
+#EXTINF:-1 tvg-country="FR" group-title="latin",Latina Salsa
+http://latinasalsa.ice.infomaniak.ch/latinasalsa.mp3
+#EXTINF:-1 tvg-country="FR" group-title="classical;jazz;music",France Musique
+http://direct.francemusique.fr/live/francemusique-midfi.mp3
+#EXTINF:-1 tvg-country="FR" group-title="aac;musique;public radio",France Musique
+http://icecast.radiofrance.fr/francemusique-hifi.aac
+#EXTINF:-1 tvg-country="FR" group-title="80s",100% Radio 80
+http://100radio-80.ice.infomaniak.ch/100radio-80-128.mp3
+#EXTINF:-1 tvg-country="FR" group-title="aac;jazz;public radio",FIP Jazz
+http://icecast.radiofrance.fr/fipjazz-hifi.aac
+#EXTINF:-1 tvg-country="FR" group-title="electronic;funk;music",Radio Meuh
+http://radiomeuh.ice.infomaniak.ch/radiomeuh-128.mp3
+#EXTINF:-1 tvg-country="FR" group-title="pop rock",Europe 2
+http://europe2.lmn.fm/europe2.mp3
+#EXTINF:-1 tvg-country="FR" group-title="sports news",RMC Info Talk Sport
+https://audio.bfmtv.com/rmcradio_128.mp3?aw_0_1st.playerId=RMC_audio_web&aggregator=RMC_audio_web
+#EXTINF:-1 tvg-country="FR",Kiss FM (de Saint-Tropez à Monaco)
+http://kissfm.ice.infomaniak.ch/kissfm-128.mp3
+#EXTINF:-1 tvg-country="FR" group-title="aac;culture;public radio",France Culture
+http://icecast.radiofrance.fr/franceculture-hifi.aac
+#EXTINF:-1 tvg-country="FR" group-title="info;lofi;radio france",france info (lofi)
+http://direct.franceinfo.fr/live/franceinfo-lofi.mp3
+#EXTINF:-1 tvg-country="FR",Generations Rap U.S
+http://generationfm-underground.ice.infomaniak.ch/generationfm-underground-high.mp3
+#EXTINF:-1 tvg-country="FR",Generations Rap FR Gold
+http://gene-wr06.ice.infomaniak.ch/gene-wr06.mp3
+#EXTINF:-1 tvg-country="FR" group-title="dancefloor;electronic dance music;eurodance",EuroDance 90 radio
+https://stream-eurodance90.fr/radio/8000/128.mp3?1627933323

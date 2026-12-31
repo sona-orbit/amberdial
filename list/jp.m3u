@@ -1,0 +1,57 @@
+#EXTM3U
+#EXTINF:-1 tvg-country="JP" group-title="international",Súper Tokio Radio
+https://streamer.radio.co/s83eb8ff39/listen
+#EXTINF:-1 tvg-country="JP" group-title="deep house;techno",Moon Mission Recordings
+http://uk5.internet-radio.com:8306/
+#EXTINF:-1 tvg-country="JP",大富ラジオ
+https://stream.zeno.fm/oaxp6mswcqltv
+#EXTINF:-1 tvg-country="JP" group-title="pop",J-Club Powerplay HipHop(Asia DREAM Radio)
+https://kathy.torontocast.com:3350/;?shoutcast
+#EXTINF:-1 tvg-country="JP",Opening Radio
+http://stream.zeno.fm/tza2ayy47qruv
+#EXTINF:-1 tvg-country="JP",J-Pop Powerplay Kawaii
+https://kathy.torontocast.com:3060/;
+#EXTINF:-1 tvg-country="JP" group-title="military",AFN GO TOKYO
+http://13743.live.streamtheworld.com/AFNP_TKO_SC
+#EXTINF:-1 tvg-country="JP",J1 Hits (HTTP)
+http://jenny.torontocast.com:8056/
+#EXTINF:-1 tvg-country="JP" group-title="jpop",J1 Gold (HTTP)
+http://jenny.torontocast.com:8062/
+#EXTINF:-1 tvg-country="JP" group-title="information;news",REPLAY NEWS - 日本語 5分ごとのニュースラジオ
+https://replaynewsja.ice.infomaniak.ch/replaynewsja-128.mp3
+#EXTINF:-1 tvg-country="JP" group-title="pop",J-POP Powerplay
+https://kathy.torontocast.com:3560/
+#EXTINF:-1 tvg-country="JP" group-title="japanese;japanese music;jazz",Jazz Sakura (asia dream radio)
+http://kathy.torontocast.com:3330/stream/1/?esPlayer&cb=82181.mp3
+#EXTINF:-1 tvg-country="JP" group-title="relax",yamanakako from Fuji Iyashinomori Woodland Study Center, The University of Tokyo Forests (Yamanakako, Yamanashi)
+http://mp3s.nc.u-tokyo.ac.jp/Fuji_CyberForest.mp3
+#EXTINF:-1 tvg-country="JP" group-title="bossa nova;jazz;piano jazz",AshiyaRadio〜アシヤ・ラヂヲ〜
+https://s3.radio.co/sc8d895604/listen
+#EXTINF:-1 tvg-country="JP" group-title="anime;touhou",Gensokyo Radio
+https://stream.gensokyoradio.net/3
+#EXTINF:-1 tvg-country="JP" group-title="j-pop;japanese;jpop",J-Pop Sakura (asia DREAM radio)
+https://quincy.torontocast.com:2070/stream.mp3
+#EXTINF:-1 tvg-country="JP" group-title="enka;japan;japanese",FM Kahoku 78.7 (FMかほく, JOZZ5AM-FM, 78.7 MHz, Kahoku City, Ishikawa)
+http://radio.kahoku.net:8000/;
+#EXTINF:-1 tvg-country="JP" group-title="indie;jpop",SOUND UP STATION NFRS
+https://stream2.rcast.net/70945
+#EXTINF:-1 tvg-country="JP",JPopsuki Radio
+http://65.21.170.149:8000/stream
+#EXTINF:-1 tvg-country="JP",Real Love Music - Radio Future Funk
+https://stream-152.zeno.fm/48533y95cnruv?zs=doyTUcjfTvCVtBOS3nlI8g
+#EXTINF:-1 tvg-country="JP" group-title="classic jazz;hawaiian music;pop",Shonan Beach FM 78.9
+http://shonanbeachfm.out.airtime.pro:8000/shonanbeachfm_a
+#EXTINF:-1 tvg-country="JP",Jazz Sakura
+https://kathy.torontocast.com:3330/;
+#EXTINF:-1 tvg-country="JP" group-title="culture;film;movie",Fred Film Radio(日本語)
+https://s10.webradio-hosting.com/proxy/fredradiojp/stream
+#EXTINF:-1 tvg-country="JP",Miku Radio
+https://miku.fm/listen/miku/mp3-320
+#EXTINF:-1 tvg-country="JP" group-title="hip-hop;hiphop;rap",WREP
+http://c13.radioboss.fm:8200/stream
+#EXTINF:-1 tvg-country="JP",ALR Jazz Radio
+http://195.154.79.204:8638/stream
+#EXTINF:-1 tvg-country="JP" group-title="classical",Ottava
+http://ottava2.out.airtime.pro:8000/ottava2_a
+#EXTINF:-1 tvg-country="JP" group-title="music;pop",J-Pop Powerplay Kawaii(asia dream radio)
+https://kathy.torontocast.com:3060/;?shoutcast

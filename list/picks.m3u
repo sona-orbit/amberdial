@@ -1,0 +1,89 @@
+#EXTM3U
+#EXTINF:-1 tvg-country="CH" group-title="classical;baroque;romantic",Radio Swiss Classic
+https://stream.srg-ssr.ch/srgssr/rsc_de/aac/96
+#EXTINF:-1 tvg-country="US" group-title="jazz;blues;new orleans",WWOZ
+https://wwoz-sc.streamguys1.com/wwoz-hi.mp3
+#EXTINF:-1 tvg-country="US" group-title="jazz;straight-ahead;vocal jazz",Jazz24
+https://knkx-live-a.edge.audiocdn.com/6285_256k
+#EXTINF:-1 tvg-country="US" group-title="indie;rock;alternative",KEXP
+https://kexp.streamguys1.com/kexp160.aac
+#EXTINF:-1 tvg-country="NL" group-title="ambient;cosmic;electronic",Intergalactic FM - The Dream Machine
+https://radio.intergalactic.fm/3
+#EXTINF:-1 tvg-country="US" group-title="eclectic;indie;electronic",KCRW Eclectic24
+https://streams.kcrw.com/e24_mp3
+#EXTINF:-1 tvg-country="FR" group-title="chill;eclectic;downtempo",Radio Meuh
+https://radiomeuh.ice.infomaniak.ch/radiomeuh-128.mp3
+#EXTINF:-1 tvg-country="JP" group-title="bossa nova;jazz;piano jazz",AshiyaRadio
+https://s3.radio.co/sc8d895604/listen
+#EXTINF:-1 tvg-country="DE" group-title="indie;eclectic;jazz",ByteFM
+https://bytefm.cast.addradio.de/bytefm/main/high/stream
+#EXTINF:-1 tvg-country="GB" group-title="eclectic;electronic;experimental",NTS 2
+https://stream-relay-geo.ntslive.net/stream2
+#EXTINF:-1 tvg-country="GH" group-title="afro;world;eclectic",Oroko Radio
+https://oroko-radio.radiocult.fm/stream
+#EXTINF:-1 tvg-country="US" group-title="freeform;eclectic;experimental",WFMU
+https://stream0.wfmu.org/freeform-128k
+#EXTINF:-1 tvg-country="IT" group-title="electronic;jazz;eclectic",Radio Raheem
+https://radioraheem.out.airtime.pro/radioraheem_a
+#EXTINF:-1 tvg-country="GB" group-title="jazz;soul;world",Worldwide FM
+https://worldwide-fm.radiocult.fm/stream
+#EXTINF:-1 tvg-country="FR" group-title="electronic;downtempo;house",FIP Electro
+https://icecast.radiofrance.fr/fipelectro-hifi.aac
+#EXTINF:-1 tvg-country="HK" group-title="classical;fine arts;chinese",RTHK Radio 4
+https://rthkradio4-live.akamaized.net/hls/live/2040080/radio4/master.m3u8
+#EXTINF:-1 tvg-country="HK" group-title="experimental;electronic;underground",Hong Kong Community Radio
+https://stream-test.hkcr.live/hls/main.m3u8
+#EXTINF:-1 tvg-country="DE" group-title="experimental;ambient;freeform",Cashmere Radio
+https://cashmereradio.out.airtime.pro/cashmereradio_b
+#EXTINF:-1 tvg-country="DE" group-title="electronic;eclectic;club",Refuge Worldwide
+https://streaming.radio.co/s3699c5e49/listen
+#EXTINF:-1 tvg-country="US" group-title="eclectic;beats;ambient",dublab
+https://dublab.out.airtime.pro/dublab_a
+#EXTINF:-1 tvg-country="FR" group-title="jazz;soul;hip-hop",Le Mellotron
+https://www.lemellotron.com/stream
+#EXTINF:-1 tvg-country="FR" group-title="jazz;bebop;soul jazz",FIP Jazz
+https://icecast.radiofrance.fr/fipjazz-hifi.aac
+#EXTINF:-1 tvg-country="KR" group-title="korean traditional;world;folk",국악방송 GugakFM
+https://mgugaklive.nowcdn.co.kr/gugakradio/gugakradio.stream/playlist.m3u8
+#EXTINF:-1 tvg-country="TW" group-title="classical;orchestral;chamber",古典音樂台 FM97.7
+http://onair.family977.com.tw:8000/live.mp3
+#EXTINF:-1 tvg-country="CH" group-title="jazz;smooth jazz;swing",Radio Swiss Jazz
+https://stream.srg-ssr.ch/srgssr/rsj/aac/96
+#EXTINF:-1 tvg-country="IT" group-title="classical;chamber;baroque",Venice Classic Radio
+https://uk2.streamingpulse.com/ssl/vcr1
+#EXTINF:-1 tvg-country="FR" group-title="world;afro;latin",FIP Monde
+https://icecast.radiofrance.fr/fipworld-hifi.aac
+#EXTINF:-1 tvg-country="US" group-title="eclectic;rock;indie",Radio Paradise
+https://stream.radioparadise.com/aac-320
+#EXTINF:-1 tvg-country="JP" group-title="classical;piano;orchestral",OTTAVA
+https://ottava2.out.airtime.pro/ottava2_a
+#EXTINF:-1 tvg-country="GB" group-title="eclectic;electronic;experimental",NTS 1
+https://stream-relay-geo.ntslive.net/stream
+#EXTINF:-1 tvg-country="GB" group-title="classical;jazz;contemporary",BBC Radio 3
+https://as-hls-ww-live.akamaized.net/pool_23461179/live/ww/bbc_radio_three/bbc_radio_three.isml/bbc_radio_three-audio%3d128000.norewind.m3u8
+#EXTINF:-1 tvg-country="PS" group-title="world;arabic;eclectic",Radio alHara
+https://stream.radioalhara.net/ra
+#EXTINF:-1 tvg-country="BE" group-title="electronic;eclectic;house",Kiosk Radio
+https://kioskradiobxl.out.airtime.pro/kioskradiobxl_b
+#EXTINF:-1 tvg-country="US" group-title="ambient;drone;sleep",Ambient Sleeping Pill
+https://radio.stereoscenic.com/asp-h
+#EXTINF:-1 tvg-country="JP" group-title="jazz;hawaiian;lounge",Shonan Beach FM 78.9
+https://shonanbeachfm.out.airtime.pro/shonanbeachfm_a
+#EXTINF:-1 tvg-country="FR" group-title="soul;funk;hip-hop",FIP Groove
+https://icecast.radiofrance.fr/fipgroove-hifi.aac
+#EXTINF:-1 tvg-country="JP" group-title="field recording;nature;ambient",CyberForest 山中湖（富士癒しの森）
+https://mp3s.nc.u-tokyo.ac.jp/Fuji_CyberForest.mp3
+#EXTINF:-1 tvg-country="US" group-title="soul;r&b;oldies",WFMU Rock'n'Soul Radio
+https://stream0.wfmu.org/rocknsoul
+#EXTINF:-1 tvg-country="FR" group-title="eclectic;hip-hop;world",Radio Nova
+https://novazz.ice.infomaniak.ch/novazz-128.mp3
+#EXTINF:-1 tvg-country="US" group-title="world;eclectic;chill",Radio Paradise Global
+https://stream.radioparadise.com/global-320
+#EXTINF:-1 tvg-country="GB" group-title="indie;alternative;eclectic",BBC Radio 6 Music
+https://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio%3d128000.norewind.m3u8
+#EXTINF:-1 tvg-country="FR" group-title="eclectic;jazz;world",FIP
+https://icecast.radiofrance.fr/fip-hifi.aac
+#EXTINF:-1 tvg-country="US" group-title="mellow;folk;acoustic",Radio Paradise Mellow
+https://stream.radioparadise.com/mellow-320
+#EXTINF:-1 tvg-country="FR" group-title="jazz;vocal jazz;soul",TSF Jazz
+https://tsfjazz.ice.infomaniak.ch/tsfjazz-high.mp3

@@ -1,0 +1,41 @@
+#EXTM3U
+#EXTINF:-1 tvg-country="KR",K-RADIO
+https://s5.radio.co/s0a9796fe3/listen
+#EXTINF:-1 tvg-country="KR" group-title="army;kpop;pop music",AFN GO HUMPHREYS The Eagle
+http://14623.live.streamtheworld.com/AFNP_OSNAAC_SC
+#EXTINF:-1 tvg-country="KR",JeonjuFM
+http://radiostream.communityradio.kr/jcfm1
+#EXTINF:-1 tvg-country="KR",Korean city pop
+http://65.21.61.215:8000/citypoptwo
+#EXTINF:-1 tvg-country="KR" group-title="music;talk",마포FM
+http://115.85.182.39/mapofm?type=.mp3
+#EXTINF:-1 tvg-country="KR",SCN - Seongseo Community FM
+http://115.85.182.39/scnfm
+#EXTINF:-1 tvg-country="KR" group-title="k-hip-hop;k-pop;k-r&b",The Maestro Radio – Korea
+https://radio.themaestroradio.com/listen/maestro_korea/radio.mp3
+#EXTINF:-1 tvg-country="KR" group-title="christian-gospel;musica cristiana",WOWCCM
+http://wowccm.iptime.org:8000/stream/1/
+#EXTINF:-1 tvg-country="KR" group-title="oldies;pop music;popular music",Oldpop Cafe
+http://cast.oldpopcafe.net:7080/
+#EXTINF:-1 tvg-country="KR" group-title="ambient;dance pop;indie pop",ARA FM
+http://141.164.38.238/listen/ara_fm/radio.mp3
+#EXTINF:-1 tvg-country="KR" group-title="culture;film;movie",Fred Film Radio(한국어)
+https://s10.webradio-hosting.com/proxy/fredradiokr/stream
+#EXTINF:-1 tvg-country="KR" group-title="24/7;gugak;jazz",yojosuknam Radio
+https://stream.yojosuknam.com/live.mp3
+#EXTINF:-1 tvg-country="KR" group-title="kpop",Listen.moe Kpop (MP3)
+https://listen.moe/kpop/fallback
+#EXTINF:-1 tvg-country="KR",MapoFM
+http://onair.mapofm.net/mapofm
+#EXTINF:-1 tvg-country="KR" group-title="asia;citypop;english",101.6 VERTHI Global - Seoul English News & Indie
+https://radio.verthi.me/stream/en-news.aac
+#EXTINF:-1 tvg-country="KR" group-title="news",REPLAY NEWS - 한국어   5분마다 뉴스 라디오
+https://replaynewskr.ice.infomaniak.ch/replaynewskr-128.mp3
+#EXTINF:-1 tvg-country="KR" group-title="far-east;kr;south-korea",freefm.lk - Korea South Sinhala Radio
+https://stream.zeno.fm/tghzpiblktzvv
+#EXTINF:-1 tvg-country="KR" group-title="acoustic;chill;citypop",104.2 베르디 라디오 - VERTHI Indie & City-Pop Seoul
+https://radio.verthi.me/stream/kr-music.aac
+#EXTINF:-1 tvg-country="KR" group-title="music;pop",Big B Radio - Kpop
+https://antares.dribbcast.com/proxy/kpop?mp=/s
+#EXTINF:-1 tvg-country="KR",SoneFM (SuwonFM)
+http://115.85.182.39/sonefm

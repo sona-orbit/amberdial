@@ -1,0 +1,59 @@
+#EXTM3U
+#EXTINF:-1 tvg-country="GB" group-title="bbc",BBC World Service
+https://stream.live.vc.bbcmedia.co.uk/bbc_world_service
+#EXTINF:-1 tvg-country="GB" group-title="dance;national;pop",Heart Dance
+https://media-ssl.musicradio.com/HeartDanceMP3
+#EXTINF:-1 tvg-country="GB" group-title="political talk",LBC Radio
+http://media-sov.musicradio.com/LBC973MP3Low
+#EXTINF:-1 tvg-country="GB",RadioX UK
+http://icecast.thisisdax.com/RadioXUKMP3
+#EXTINF:-1 tvg-country="GB" group-title="techno",Techno.FM
+http://stream.techno.fm/radio.mp3
+#EXTINF:-1 tvg-country="GB" group-title="classical",Classic FM UK
+http://media-the.musicradio.com/ClassicFM
+#EXTINF:-1 tvg-country="GB" group-title="classic hits;national;oldies",Gold
+https://media-ssl.musicradio.com/GoldMP3
+#EXTINF:-1 tvg-country="GB" group-title="classic fm;classical",Classic FM
+http://media-ice.musicradio.com/ClassicFMMP3
+#EXTINF:-1 tvg-country="GB" group-title="england;english;london",BBC News HD (720P)
+https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
+#EXTINF:-1 tvg-country="GB",Different Drumz DnB Radio
+http://andromeda.shoutca.st:8031/
+#EXTINF:-1 tvg-country="GB" group-title="chillout;national;public radio",Smooth Chill
+https://media-ssl.musicradio.com/ChillMP3
+#EXTINF:-1 tvg-country="GB" group-title="london;news;talk",LBC London (London stream) MP3
+http://media-ice.musicradio.com/LBCLondonMP3Low
+#EXTINF:-1 tvg-country="GB" group-title="alternative;alternative rock;garage",TMM 1
+https://listen-msmn.sharp-stream.com/nme1.mp3
+#EXTINF:-1 tvg-country="GB" group-title="indie;pop",Radio X
+http://media-the.musicradio.com/RadioXUK
+#EXTINF:-1 tvg-country="GB" group-title="country;pop;rock",Radio Caroline
+http://78.129.202.200:8040/;
+#EXTINF:-1 tvg-country="GB" group-title="jazz",Jazz London Radio
+http://radio.canstream.co.uk:8075/live.mp3
+#EXTINF:-1 tvg-country="GB" group-title="adult contemporary;national;pop",Heart UK
+http://media-ice.musicradio.com/HeartUKMP3
+#EXTINF:-1 tvg-country="GB",Radio X Manchester
+http://media-the.musicradio.com/RadioXManchester
+#EXTINF:-1 tvg-country="GB" group-title="80s;national;pop",Heart 80s
+https://media-ssl.musicradio.com/Heart80sMP3
+#EXTINF:-1 tvg-country="GB" group-title="love;love songs;lovesongs",LOVE.radio Only Love Songs 70s80s90s
+https://loveradio.streamingmedia.it/england
+#EXTINF:-1 tvg-country="GB" group-title="news;talk",LBC London (National stream)
+http://media-ice.musicradio.com/LBCUKMP3Low
+#EXTINF:-1 tvg-country="GB" group-title="london;news;talk",LBC London (London stream) AAC
+http://media-sov.musicradio.com/LBCLondon
+#EXTINF:-1 tvg-country="GB" group-title="pop",Capital FM London
+http://media-ice.musicradio.com/CapitalMP3
+#EXTINF:-1 tvg-country="GB" group-title="alternative;electronic;hiphop",TMM 2
+https://listen-msmn.sharp-stream.com/nme2.mp3
+#EXTINF:-1 tvg-country="GB" group-title="90s;national;pop",Heart 90s
+https://media-ssl.musicradio.com/Heart90sMP3
+#EXTINF:-1 tvg-country="GB",Classic FM at the Movies
+http://media-sov.musicradio.com/ClassicFM-M-Movies
+#EXTINF:-1 tvg-country="GB",BEST SMOOTH JAZZ - UK
+http://64.95.243.43:8002/stream
+#EXTINF:-1 tvg-country="GB" group-title="news",LBC London News
+http://media-ice.musicradio.com/LBC1152
+#EXTINF:-1 tvg-country="GB" group-title="adult contemporary;pop rock",Heart London 106.2 [AAC]
+http://media-ice.musicradio.com/HeartLondon

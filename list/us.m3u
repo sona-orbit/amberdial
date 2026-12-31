@@ -1,0 +1,59 @@
+#EXTM3U
+#EXTINF:-1 tvg-country="US" group-title="1930;1940;1950",Classic Vinyl HD
+https://icecast.walmradio.com:8443/classic
+#EXTINF:-1 tvg-country="US" group-title="easy listening;jazz;smooth jazz",101 SMOOTH JAZZ
+http://jking.cdnstream1.com/b22139_128mp3
+#EXTINF:-1 tvg-country="US" group-title="classic country;waynesboro",181.FM - Highway 181
+https://listen.181fm.com/181-highway_128k.mp3
+#EXTINF:-1 tvg-country="US" group-title="70s;80s;90s",LOVE RADIO Only Love Songs 70s80s90s - www.love.radio
+http://shoutcast3.streamingmedia.it:3162/
+#EXTINF:-1 tvg-country="US" group-title="80s;glam metal;hair metal",Hard Rock Heaven
+http://hydra.cdnstream.com/1521_128
+#EXTINF:-1 tvg-country="US" group-title="hiphop;rnb",2000 FM - RnB & Hip-Hop
+http://bigrradio.cdnstream1.com/5105_128
+#EXTINF:-1 tvg-country="US" group-title="easy listening;mellow;smooth jazz",101 SMOOTH JAZZ MELLOW MIX
+http://streaming.live365.com/b48071_128mp3
+#EXTINF:-1 tvg-country="US" group-title="rock",WEOW FM 92.7
+http://ice42.securenetsystems.net/WEOW
+#EXTINF:-1 tvg-country="US" group-title="80s;aor;glam metal",Big R Radio - 80s Metal FM
+http://bigrradio.cdnstream1.com/5186_128
+#EXTINF:-1 tvg-country="US" group-title="60s;70s;80s",Nostalgie New York
+http://c32.radioboss.fm:8139/stream
+#EXTINF:-1 tvg-country="US" group-title="country;pop;rock",181.FM - Kickin' Country
+https://listen.181fm.com/181-kickincountry_128k.mp3
+#EXTINF:-1 tvg-country="US" group-title="hits;ocean drive;rsl",Miami Beach Radio
+https://streaming.radiostreamlive.com/miamibeachradio_devices
+#EXTINF:-1 tvg-country="US" group-title="country",.977 Country
+http://15113.live.streamtheworld.com/977_COUNTRY_SC
+#EXTINF:-1 tvg-country="US" group-title="jazz;smooth jazz",.977 Smooth Jazz
+http://14543.live.streamtheworld.com/977_SMOOJAZZ_SC
+#EXTINF:-1 tvg-country="US" group-title="ambient;meditation;sleep",Ambient Sleeping Pill
+http://radio.stereoscenic.com/asp-h
+#EXTINF:-1 tvg-country="US",98.1 KBEAR
+http://desertmountainbroadcasting.streamguys1.com/KYYA
+#EXTINF:-1 tvg-country="US" group-title="news",Fox News Radio
+https://live.amperwave.net/direct/foxnewsradio-foxnewsradioaac-imc?source=fnr.web
+#EXTINF:-1 tvg-country="US" group-title="choral;christian;christian music",WALM 2 HD
+https://icecast.walmradio.com:8443/walm2
+#EXTINF:-1 tvg-country="US" group-title="classical;relax",Your Classical - Relax
+http://relax.stream.publicradio.org/relax.mp3
+#EXTINF:-1 tvg-country="US" group-title="electronic;frisky;new york city",Frisky
+http://stream2.friskyradio.com/frisky_mp3_hi
+#EXTINF:-1 tvg-country="US" group-title="80s;90s;hits",.977 The Mix
+http://24293.live.streamtheworld.com/977_MIX_SC
+#EXTINF:-1 tvg-country="US" group-title="drum and bass",Bassdrive
+http://ice.bassdrive.net/stream
+#EXTINF:-1 tvg-country="US" group-title="oldies",.977 Oldies
+http://26433.live.streamtheworld.com/977_OLDIES_SC
+#EXTINF:-1 tvg-country="US" group-title="california;eclectic;free",Radio Paradise Main Mix (EU) 320k AAC
+http://stream-uk1.radioparadise.com/aac-320
+#EXTINF:-1 tvg-country="US" group-title="1970s;1980s;70's",70s 80s Disco Funk ModernSoul Boogie
+https://discofunk.streamingmedia.it/usa
+#EXTINF:-1 tvg-country="US" group-title="news;news talk;political talk",NPR 24 Hour Program Stream
+http://npr-ice.streamguys1.com/live.mp3
+#EXTINF:-1 tvg-country="US" group-title="80s",.977 80s
+http://17573.live.streamtheworld.com/977_80_SC
+#EXTINF:-1 tvg-country="US" group-title="hits;top 40",.977 Hitz
+http://18863.live.streamtheworld.com/977_HITS_SC
+#EXTINF:-1 tvg-country="US" group-title="news",NBC News Radio
+http://stream.revma.ihrhls.com/zc6043

@@ -1,0 +1,61 @@
+#EXTM3U
+#EXTINF:-1 tvg-country="DE" group-title="classic rock",Antenne Bayern - Classic Rock Live (MP3)
+http://mp3channels.webradio.antenne.de/classic-rock-live
+#EXTINF:-1 tvg-country="DE" group-title="hiphop;rap",90s90s HipHop & Rap
+http://streams.90s90s.de/hiphop/mp3-192/streams.90s90s.de/
+#EXTINF:-1 tvg-country="DE" group-title="90s;hits;pop",90s90s Hits
+http://streams.90s90s.de/pop/mp3-192/streams.90s90s.de/
+#EXTINF:-1 tvg-country="DE" group-title="eurodance",Hit Radio FFH - Eurodance
+http://mp3.ffh.de/ffhchannels/hqeurodance.mp3?aw_0_req.gdpr=true
+#EXTINF:-1 tvg-country="DE" group-title="culture;information;news",Deutschlandfunk | DLF | MP3 128k
+https://st01.sslstream.dlf.de/dlf/01/128/mp3/stream.mp3?aggregator=web
+#EXTINF:-1 tvg-country="DE" group-title="50s;60s;70s",Laut.FM 1000 Oldies
+http://1000oldies.stream.laut.fm/1000oldies?t302=2018-01-16_15-40-29&uuid=37780fea-d865-4439-9a4a-66f3ec1715a0
+#EXTINF:-1 tvg-country="DE" group-title="reggae",Reggae Radio Rastamusic.com
+http://origin-rastamusic.streamguys1.com/rastamusic.mp3
+#EXTINF:-1 tvg-country="DE" group-title="ambient;dance;electronic",Total instrumental
+http://stream.laut.fm/total-instrumental
+#EXTINF:-1 tvg-country="DE" group-title="music;news;talk",WDR 2 Rheinland
+http://wdr-wdr2-rheinland.icecast.wdr.de/wdr/wdr2/rheinland/mp3/128/stream.mp3
+#EXTINF:-1 tvg-country="DE" group-title="90s;techno",90s90s Techno HQ
+http://streams.90s90s.de/techno/mp3-192/radiode/
+#EXTINF:-1 tvg-country="DE" group-title="alternative metal;alternative rock;grunge",Best Of Rock.FM Alternative Rock
+https://bestofrockfm.stream.vip/altrock/mp3-256/bestofrock.fm/
+#EXTINF:-1 tvg-country="DE" group-title="90er;90s;dance",- 0 N - 90s on Radio
+https://0n-90s.radionetz.de/0n-90s.mp3
+#EXTINF:-1 tvg-country="DE" group-title="90s;dance;electronica",Sunshine Live - Die 90er
+http://stream.sunshine-live.de/90er/mp3-192/stream.sunshine-live.de
+#EXTINF:-1 tvg-country="DE" group-title="pop;top 40",Hit Radio FFH
+http://mp3.ffh.de/radioffh/hqlivestream.mp3
+#EXTINF:-1 tvg-country="DE" group-title="electronic;techno;trance",TranceBase.FM - AAC HD 256k
+http://listen.trancebase.fm/tunein-aac-hd-pls
+#EXTINF:-1 tvg-country="DE" group-title="80s;new wave;pop",80s80s Radio
+http://regiocast.streamabc.net/regc-80s80smweb2517500-mp3-192-1672667?sABC=6o216409%230%236q8s7o7o3p7411o9n0871834qs5r90so%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1797350409
+#EXTINF:-1 tvg-country="DE" group-title="news;pop;rock",SWR3
+https://liveradio.swr.de/sw282p3/swr3/play.mp3
+#EXTINF:-1 tvg-country="DE" group-title="dance;trance",Sunshine Live
+http://stream.sunshine-live.de/live/mp3-192/stream.sunshine-live.de/
+#EXTINF:-1 tvg-country="DE" group-title="80s",Hit Radio FFH - 80er
+http://mp3.ffh.de/ffhchannels/hq80er.mp3
+#EXTINF:-1 tvg-country="DE" group-title="90s",90s90s Dance HQ
+http://streams.90s90s.de/eurodance/mp3-192/radiode/
+#EXTINF:-1 tvg-country="DE" group-title="music;variety",MANGORADIO
+https://mangoradio.stream.laut.fm/mangoradio
+#EXTINF:-1 tvg-country="DE" group-title="adult contemporary;alternative;ard",Radio Eins
+http://d121.rndfnk.com/ard/rbb/radioeins/live/mp3/128/stream.mp3?cid=01FC1WH12KJ93TCQPDSE2E5PZ9&sid=3NWVGkTOu405J8vgzZR0nsCtpdq&token=SrVGCs2pXhk1ajJhNOXr4zgdrCLjeibabkTiiNTXdpc&tvf=HClHMYOX8RhkMTIxLnJuZGZuay5jb20
+#EXTINF:-1 tvg-country="DE" group-title="rock classics",ROCK ANTENNE Classic Perlen
+http://mp3channels.webradio.rockantenne.de/classic-perlen
+#EXTINF:-1 tvg-country="DE" group-title="instrumental",RMNinstrumental
+http://stream.instrumentalhits.de:8060/
+#EXTINF:-1 tvg-country="DE" group-title="chillout",Antenne Bayern - Chillout
+http://mp3channels.webradio.antenne.de/chillout
+#EXTINF:-1 tvg-country="DE" group-title="70er;70s;oldies",- 0 N - 70s on Radio
+https://0n-70s.radionetz.de/0n-70s.mp3
+#EXTINF:-1 tvg-country="DE" group-title="dance;electronic;minimal",Sunshine Live - Techno
+http://stream.sunshine-live.de/techno/mp3-192/stream.sunshine-live.de/
+#EXTINF:-1 tvg-country="DE" group-title="country",Country 108
+http://tuner.country108.com/;
+#EXTINF:-1 tvg-country="DE" group-title="00s;dance",Sunshine Live - Classics
+http://stream.sunshine-live.de/classics/mp3-192/stream.sunshine-live.de/
+#EXTINF:-1 tvg-country="DE" group-title="information;news",MDR Aktuell
+http://mdr-284340-0.sslcast.mdr.de/mdr/284340/0/mp3/high/stream.mp3
